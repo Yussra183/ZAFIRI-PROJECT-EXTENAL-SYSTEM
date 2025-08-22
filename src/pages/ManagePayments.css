@@ -1,0 +1,98 @@
+.manage-payments {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.manage-payments h2 {
+  color: #1CA3DE;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Search input aligned right */
+.manage-payments .filters {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+/* Search wrapper with magnifying glass */
+.search-wrapper {
+  position: relative;
+  width: 250px;
+}
+
+.search-wrapper input {
+  width: 100%;
+  padding: 8px 35px 8px 12px; /* space for icon */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-wrapper .search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #888;
+  font-size: 16px;
+}
+
+/* Payment Table */
+.manage-payments table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.manage-payments th,
+.manage-payments td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+  font-size: 14px;
+}
+
+.manage-payments th {
+  background-color: #1CA3DE;
+  color: white;
+  text-transform: uppercase;
+}
+
+.manage-payments tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.manage-payments tr:hover {
+  background-color: #f1faff;
+}
+
+/* Action button */
+.manage-payments td button {
+  padding: 6px 12px;
+  background-color: #1CA3DE;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  min-width: 100px;
+}
+
+.manage-payments td button:hover {
+  background-color: #148bb8;
+}
+
+/* Status labels */
+.status-paid {
+  color: green;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: red;
+  font-weight: bold;
+}

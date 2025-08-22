@@ -1,0 +1,92 @@
+/* Sidebar */
+.admin-sidebar {
+  width: 250px;
+  background-color: #1CA3DE;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.admin-sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.admin-sidebar ul li {
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.admin-sidebar ul li:hover,
+.admin-sidebar ul li.active {
+  background-color: white;
+  color: #1CA3DE;
+  font-weight: bold;
+}
+
+.admin-sidebar .icon {
+  font-size: 18px;
+}
+
+.logout-btn {
+  background-color: white;
+  color: #1CA3DE;
+  font-weight: bold;
+  margin-top: auto;
+  text-align: center;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.logout-btn:hover {
+  background-color: #148bbf;
+  color: white;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 768px) {
+  .admin-sidebar {
+    width: 100%;
+    flex-direction: row;
+    height: 100vh;
+    padding: 10px 20px;
+  }
+
+  .admin-sidebar h2 {
+    display: none;
+  }
+
+  .admin-sidebar ul {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .admin-sidebar .label {
+    display: none;
+  }
+
+  .admin-sidebar ul li.active .label,
+  .admin-sidebar ul li:hover .label {
+    display: inline;
+  }
+
+  .logout-btn {
+    display: none;
+  }
+}

@@ -1,0 +1,54 @@
+.application-container {
+  padding: 20px;
+}
+
+.application-container h2 {
+  color: #1ca3de;
+  margin-bottom: 10px;
+}
+
+.application-container p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.application-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.application-table th,
+.application-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.application-table th {
+  background-color: #1ca3de;
+  color: white;
+}
+
+.application-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.application-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.view-btn {
+  background: #1ca3de;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #148cbf;
+}

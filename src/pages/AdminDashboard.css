@@ -1,0 +1,163 @@
+/* AdminDashboard Fullscreen Layout without scroll */
+.admin-container {
+  display: flex;
+  height: 100vh; /* full viewport height */
+  width: 100vw;  /* full viewport width */
+  background-color: #f0f8ff; /* light background */
+   /* kuondoa scroll */
+}
+
+/* Sidebar kushoto - fixed, always visible */
+.admin-sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1CA3DE;
+  border-right: 2px solid #1CA3DE;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-sidebar h2 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.admin-sidebar li {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  color:white;
+}
+
+.admin-sidebar li:hover {
+  background-color: #f0f8ff;
+  color: #1CA3DE;
+}
+
+.admin-sidebar li.active {
+  background-color: #1CA3DE;
+  color: white;
+}
+
+.admin-sidebar li .icon {
+  margin-right: 10px;
+}
+
+.admin-sidebar li.logout {
+  margin-top: 40px;
+  background-color: white;
+  color: #1CA3DE!important;
+  justify-content: center;
+}
+
+.admin-sidebar li.logout:hover {
+  background-color: blue;
+}
+
+/* Main content kulia */
+.admin-content {
+  margin-left: 240px; /* sidebar width */
+  padding: 20px;
+  flex: 1;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* no scroll */
+}
+
+/* Header */
+.admin-content h1 {
+  color: #1CA3DE;
+  font-size: 28px;
+  margin-bottom: 20px;
+  flex-shrink: 0; /* header isishrink */
+}
+
+/* Cards container */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  flex: 1; /* cards zijaze remaining space */
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+/* Individual card */
+.card {
+  background-color: #ffffff;
+  flex: 1 1 200px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(28, 163, 222, 0.3);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(28, 163, 222, 0.5);
+}
+
+.card h3 {
+  color: #1CA3DE;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-content {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .cards {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-right: none;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .admin-sidebar ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .admin-sidebar li {
+    flex: none;
+    padding: 10px;
+  }
+}

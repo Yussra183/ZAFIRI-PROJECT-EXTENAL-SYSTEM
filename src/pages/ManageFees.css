@@ -1,0 +1,77 @@
+.manage-fees-container {
+  padding: 20px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.manage-fees-container h2 {
+  color: #1CA3DE;
+  margin-bottom: 15px;
+}
+
+.add-fee-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-fee-form input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1 1 200px;
+}
+
+.add-fee-form button {
+  background-color: #1CA3DE;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.fees-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(28, 163, 222, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.fees-table th,
+.fees-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.fees-table th {
+  background-color: #1CA3DE;
+  color: #fff;
+}
+
+.fees-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #1CA3DE;
+}
+
+.delete-btn {
+  background-color: #ff4d4d;
+}

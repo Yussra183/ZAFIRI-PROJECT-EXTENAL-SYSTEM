@@ -1,0 +1,44 @@
+.payments-container {
+  padding: 20px;
+}
+
+.payments-container h2 {
+  color: #1ca3de;
+  margin-bottom: 15px;
+}
+
+.payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.payments-table th,
+.payments-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.payments-table th {
+  background-color: #1ca3de;
+  color: #fff;
+}
+
+.payments-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.payments-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.used {
+  color: green;
+  font-weight: bold;
+}
+
+.not-used {
+  color: red;
+  font-weight: bold;
+}

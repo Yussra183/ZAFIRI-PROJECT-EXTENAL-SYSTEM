@@ -1,0 +1,85 @@
+/* Sidebar container */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: #ffffff;
+  border-right: 2px solid #1CA3DE;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: width 0.3s;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Collapsed state */
+.sidebar.collapsed {
+  width: 80px;
+}
+
+/* Toggle button */
+.toggle-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+  color: #1CA3DE;
+}
+
+/* Sidebar title */
+.sidebar-title {
+  color: #1CA3DE;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* Nav items */
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar nav ul li {
+  margin-bottom: 15px;
+}
+
+.sidebar nav ul li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #1CA3DE;
+  font-weight: 500;
+  transition: background 0.2s;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.sidebar nav ul li a:hover {
+  background-color: rgba(28, 163, 222, 0.1);
+}
+
+/* Icons and labels */
+.sidebar nav ul li a span {
+  margin-left: 10px;
+}
+
+/* Logout button */
+.logout-btn {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  background-color: #1CA3DE;
+  color: #fff;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn span {
+  margin-left: 10px;
+}

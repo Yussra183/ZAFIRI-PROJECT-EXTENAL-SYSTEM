@@ -1,0 +1,151 @@
+/* Login.css */
+
+/* Styling kwa body yote */
+body {
+  background: whitesmoke; 
+  color: white; /* Rangi nyeupe kwa maandishi ya jumla */
+  font-family: Arial, sans-serif; /* Font safi kwa urahisi wa kusoma */
+  margin: 0;
+  padding: 0;
+  display: flex; /* Tumia flexbox kuweka content katikati ya screen */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Hakikisha inachukua urefu wote wa screen */
+}
+
+/* Container ya Login form */
+.login-container {
+  background: white; /* Background nyeupe kwa container */
+  color: #1CA3DE; /* Rangi ya bluu nyepesi kwa maandishi ndani ya container */
+  padding: 2rem;
+  border-radius: 8px; /* Pembe zilizopinda */
+  max-width: 400px; /* Upana wa juu wa container */
+  margin: 2rem auto; /* Weka katikati na nafasi juu/chini */
+  box-shadow: 0 4px 12px rgba(28, 163, 222, 0.2); /* Kivuli laini */
+  text-align: center; /* Weka maandishi katikati */
+}
+
+/* Heading ya Login */
+.login-container h2 {
+  margin-bottom: 25px;
+  color: #1CA3DE; /* Rangi ya bluu nyepesi */
+}
+
+/* Form yenyewe */
+.login-form {
+  margin-top: 20px;
+}
+
+/* Kila kundi la form (label na input) */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left; /* Weka maandishi kushoto ndani ya kundi */
+}
+
+/* Labels za input */
+label {
+  display: block; /* Hakikisha label inachukua mstari wake */
+  margin-bottom: 8px;
+  color: #1CA3DE; /* Rangi ya bluu nyepesi */
+  font-weight: bold; /* Maandishi mazito */
+}
+
+/* Input fields (username, password) */
+input[type="text"],
+input[type="password"] {
+  width: calc(100% - 20px); /* Punguza upana kwa ajili ya padding */
+  padding: 12px 10px; /* Padding ndani ya input */
+  margin-bottom: 1rem;
+  border: 2px solid #1CA3DE; /* Border ya bluu nyepesi */
+  border-radius: 5px; /* Pembe zilizopinda */
+  background: white;
+  color: #1CA3DE; /* Rangi ya maandishi ndani ya input */
+  font-size: 1rem; /* Ukubwa wa font */
+}
+
+/* Styling input ikichaguliwa (focus) */
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #0d7db3; /* Bluu nyeusi kidogo */
+  outline: none; /* Ondoa outline default */
+  box-shadow: 0 0 0 3px rgba(28, 163, 222, 0.3); /* Kivuli kidogo cha bluu */
+}
+
+/* Ujumbe wa makosa (error) */
+.error-message {
+  color: #d9534f; /* Rangi nyekundu kwa makosa */
+  margin-top: -10px; /* Pangilia na input */
+  margin-bottom: 15px;
+  font-size: 0.9em;
+  font-weight: bold;
+}
+
+/* Ujumbe wa 'Loading...' */
+.loading-message {
+  color: #1CA3DE; /* Rangi ya bluu nyepesi */
+  margin-top: 10px;
+  margin-bottom: 15px;
+  font-size: 0.9em;
+}
+
+/* Kitufe cha Login */
+.login-button {
+  background-color: #1CA3DE; /* Background bluu nyepesi */
+  color: white; /* Maandishi meupe */
+  padding: 12px 25px;
+  border: none; /* Hakuna border */
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer; /* Badilisha kishale kuwa kidole */
+  transition: background-color 0.3s ease, color 0.3s ease; /* Transition laini */
+  width: 100%; /* Chukua upana wote */
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Kitufe cha Login kinaposhikwa au kuguswa */
+.login-button:hover:not(:disabled) {
+  background-color: white; /* Background nyeupe */
+  color: #1CA3DE; /* Maandishi bluu nyepesi */
+  border: 2px solid #1CA3DE; /* Border bluu nyepesi */
+}
+
+/* Kitufe cha Login kikiwa disabled */
+.login-button:disabled {
+  background-color: #cccccc; /* Rangi ya kijivu */
+  color: #666;
+  cursor: not-allowed; /* Kishale cha kuzuia */
+}
+
+/* Maandishi ya "Don't have an account?" */
+.register-text {
+  margin-top: 25px;
+  color: #666; /* Rangi ya kijivu iliyokoza */
+  font-size: 0.95rem;
+}
+
+/* Kitufe cha Register (ndani ya paragraph) */
+.register-button {
+  color: #1CA3DE; /* Rangi ya bluu nyepesi */
+  background: none; /* Hakuna background */
+  border: none; /* Hakuna border */
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0;
+  /* !!! Hapa ndipo marekebisho yamefanyika !!! */
+  text-decoration: none; /* IMEONDOLEWA: mstari chini ya maandishi wakati wa kawaida */
+  transition: color 0.3s ease; /* Transition laini */
+}
+
+/* Kitufe cha Register kinaposhikwa */
+.register-button:hover:not(:disabled) {
+  color: #0d7db3; /* Bluu nyeusi kidogo */
+  text-decoration: none; /* Hakuna mstari wa chini hata ukishika */
+}
+
+/* Kitufe cha Register kikiwa disabled */
+.register-button:disabled {
+  color: #cccccc;
+  cursor: not-allowed;
+  text-decoration: none; /* Ondoa mstari wa chini */
+}
